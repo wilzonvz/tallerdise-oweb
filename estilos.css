@@ -1,0 +1,123 @@
+.migas{
+    padding: 10px;
+    background-color: #f8f9fa;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+.migas a { 
+    color: #007BFF; 
+    text-decoration: none;
+ }
+.migas a:hover { 
+    text-decoration: underline;
+ }
+.migas span { 
+    color: #6c757d; 
+}
+
+/* Menu responsive */
+.menu-responsive {
+    color: white;
+    padding: 15px;
+    text-decoration: none;
+    border-bottom: 1px solid #555;
+    box-sizing: border-box;
+}
+
+@media screen and (max-width: 600px){
+    .menu-responsive{
+        flex-direction: row;
+        justify-content: center;
+    }
+    .menu-responsive a{
+        border-bottom: none;
+    }
+}
+
+/* tarjetas responsivas */
+
+.grid-galeria{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    padding: 20px
+}
+
+.tarjeta-item{
+    height: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 2rem;
+}
+
+/* ocultar elementos en móvil */
+
+@media screen and (max-width: 768px){
+    .sidebar-oculto{
+        display: none;
+    }
+}
+
+/* Imágenes fluidas */
+
+.img-fluid{
+    max-width: 100%;
+    height: auto;
+    display: block;
+    
+}
+
+/* Hero Section Responsive */
+
+.hero{
+    background-image: url(paisaje2.jpg);
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-size: cover;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.hero h1{
+    font-size: 2rem;
+}
+
+@media screen and (min-width:768px) {
+    .hero h1{
+        font-size:4rem;
+    }
+}
+
+/* footer */
+
+.footer-pro{
+    background-color: #222;
+    color: white;
+    padding: 20px;
+    display :flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    box-sizing: border-box;
+}
+
+.col-footer{
+    width: 30%;
+
+}
+
+.col-footer ul{
+    list-style: none;
+    padding: 0;
+}
+
+.col-footer a {
+    color: #aaa;
+}
+
